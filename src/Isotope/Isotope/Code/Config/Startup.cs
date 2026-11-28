@@ -88,7 +88,7 @@ public partial class Startup
             ForwardedHeaders = ForwardedHeaders.All,
         };
         opts.KnownProxies.Clear();
-        opts.KnownNetworks.Clear();
+        opts.KnownIPNetworks.Clear();
         return opts;
     }
 

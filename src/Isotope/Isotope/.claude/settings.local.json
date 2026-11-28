@@ -23,7 +23,10 @@
       "Bash(npm run build-admin:*)",
       "Bash(npm ls:*)",
       "WebSearch",
-      "Bash(dotnet build:*)"
+      "Bash(dotnet build:*)",
+      "Bash(grep:*)",
+      "Bash(dotnet ef migrations add:*)",
+      "Bash(dotnet tool restore:*)"
     ],
     "deny": [],
     "ask": []

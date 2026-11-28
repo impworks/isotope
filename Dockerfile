@@ -13,7 +13,7 @@ RUN cd Areas/Front/ClientApp && npm ci
 RUN cd Areas/Admin/ClientApp && npm run build
 RUN cd Areas/Front/ClientApp && npm run build
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS net-builder
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS net-builder
 WORKDIR /build
 ADD src/Isotope/Isotope.sln .
 ADD src/Isotope/Isotope/Isotope.csproj Isotope/
